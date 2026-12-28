@@ -20,3 +20,4 @@ https://nl.mirror.babylon.network/torproject/dist/
 https://fr.mirror.babylon.network/torproject/dist/
 https://cyberside.net.ee/sibul/dist/
 https://tormirror.tb-itf-tor.de/dist/
+http://scpalcwstkydpa3y7dbpkjs2dtr7zvtvdbyj3dqwkucfrwyixcl5ptqd.onion/
